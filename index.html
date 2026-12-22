@@ -29,236 +29,93 @@
 
     /* LOGIN */
     .login-shell {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
+      min-height: 100vh; display: flex; flex-direction: column; justify-content: space-between;
       background: linear-gradient(180deg, #eef3f8 0%, #f4f6f9 100%);
     }
     .login-topbar {
-      background: #fff;
-      border-bottom: 1px solid var(--border);
-      padding: 12px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      background: #fff; border-bottom: 1px solid var(--border); padding: 12px 24px;
+      display: flex; align-items: center; justify-content: space-between;
     }
-    .login-main {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px 16px;
-    }
+    .login-main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 24px 16px; }
     .login-card {
-      width: 100%;
-      max-width: 410px;
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
-      padding: 28px 26px;
+      width: 100%; max-width: 410px; background: #fff; border: 1px solid var(--border);
+      border-radius: 10px; box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08); padding: 28px 26px;
     }
     .login-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
     .login-subtitle { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
     .form-group { margin-bottom: 14px; }
     .form-label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #374151; }
-    .form-input {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #cbd5e1;
-      border-radius: 6px;
-      font-size: 14px;
-      background: #fff;
-    }
+    .form-input { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; background: #fff; }
     .form-input:focus { outline: 2px solid rgba(0, 85, 150, 0.25); border-color: var(--gov-blue); }
-    .login-error {
-      background: var(--danger-bg);
-      color: var(--danger-text);
-      border: 1px solid #fecaca;
-      border-radius: 6px;
-      padding: 9px 12px;
-      font-size: 13px;
-      margin-bottom: 14px;
-    }
-    .btn-login {
-      width: 100%;
-      padding: 10px 14px;
-      border: none;
-      border-radius: 6px;
-      background: var(--gov-blue);
-      color: #fff;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-    }
+    .login-error { background: var(--danger-bg); color: var(--danger-text); border: 1px solid #fecaca; border-radius: 6px; padding: 9px 12px; font-size: 13px; margin-bottom: 14px; }
+    .btn-login { width: 100%; padding: 10px 14px; border: none; border-radius: 6px; background: var(--gov-blue); color: #fff; font-size: 14px; font-weight: 700; cursor: pointer; }
     .btn-login:hover { background: #00447a; }
     .login-hint { font-size: 12px; color: var(--muted); margin-top: 14px; text-align: center; }
 
     /* HEADER */
     .topbar {
-      background: #fff;
-      border-bottom: 1px solid var(--border);
-      padding: 10px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      position: sticky;
-      top: 0;
-      z-index: 50;
+      background: #fff; border-bottom: 1px solid var(--border); padding: 10px 20px;
+      display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 50;
     }
     .brand { display: flex; align-items: center; gap: 8px; cursor: pointer; }
-    .brand-icon {
-      width: 30px; height: 30px; border-radius: 6px;
-      background: var(--campus-red); color: #fff;
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 800; font-size: 16px;
-    }
+    .brand-icon { width: 30px; height: 30px; border-radius: 6px; background: var(--campus-red); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; }
     .brand-text { font-weight: 800; font-size: 20px; letter-spacing: 0.5px; color: #111827; }
     .topbar-right { display: flex; align-items: center; gap: 16px; font-size: 15px; }
-    .icon-btn {
-      position: relative; cursor: pointer; color: #4b5563;
-      background: none; border: none; font-size: 18px; padding: 4px 6px; border-radius: 6px;
-    }
+    .icon-btn { position: relative; cursor: pointer; color: #4b5563; background: none; border: none; font-size: 18px; padding: 4px 6px; border-radius: 6px; }
     .icon-btn:hover { background: #f3f4f6; }
-    .badge {
-      position: absolute; top: -2px; right: -2px;
-      background: var(--campus-red); color: #fff;
-      font-size: 10px; font-weight: 700; padding: 1px 5px; border-radius: 999px;
-    }
+    .badge { position: absolute; top: -2px; right: -2px; background: var(--campus-red); color: #fff; font-size: 10px; font-weight: 700; padding: 1px 5px; border-radius: 999px; }
 
-    /* MENÚ FLOTANTE DE NOTIFICACIONES */
-    .notif-wrapper { position: relative; }
+    /* MENÚS FLOTANTES */
+    .notif-wrapper, .profile-wrapper { position: relative; }
     .notif-menu {
-      position: absolute;
-      top: 44px;
-      right: -48px;
-      width: 330px;
-      max-width: calc(100vw - 24px);
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
-      z-index: 105;
-      overflow: hidden;
+      position: absolute; top: 44px; right: -48px; width: 330px; max-width: calc(100vw - 24px);
+      background: #fff; border: 1px solid var(--border); border-radius: 8px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14); z-index: 105; overflow: hidden;
     }
-    .notif-header {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 11px 14px;
-      border-bottom: 1px solid var(--border);
-      background: #f8fafc;
-      font-size: 13px; font-weight: 700; color: #111827;
-    }
-    .notif-mark {
-      background: none; border: none; color: var(--gov-blue);
-      font-size: 12px; font-weight: 600; cursor: pointer;
-    }
+    .notif-header { display: flex; justify-content: space-between; align-items: center; padding: 11px 14px; border-bottom: 1px solid var(--border); background: #f8fafc; font-size: 13px; font-weight: 700; }
+    .notif-mark { background: none; border: none; color: var(--gov-blue); font-size: 12px; font-weight: 600; cursor: pointer; }
     .notif-mark:hover { text-decoration: underline; }
-    .notif-item {
-      display: block; width: 100%; text-align: left;
-      background: #fff; border: none; border-bottom: 1px solid #f1f5f9;
-      padding: 11px 14px; cursor: pointer;
-    }
-    .notif-item:last-child { border-bottom: none; }
+    .notif-item { display: block; width: 100%; text-align: left; background: #fff; border: none; border-bottom: 1px solid #f1f5f9; padding: 11px 14px; cursor: pointer; }
     .notif-item:hover { background: #f8fafc; }
     .notif-item.unread { background: #f0f7ff; }
     .notif-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 3px; }
     .notif-title { font-size: 13px; font-weight: 700; color: #111827; }
     .notif-time { font-size: 11px; color: var(--gov-blue); font-weight: 700; white-space: nowrap; }
     .notif-desc { font-size: 12px; color: #4b5563; line-height: 1.4; }
-    .notif-footer {
-      padding: 9px 14px; background: #f8fafc; border-top: 1px solid var(--border);
-      text-align: center; font-size: 12px;
-    }
+    .notif-footer { padding: 9px 14px; background: #f8fafc; border-top: 1px solid var(--border); text-align: center; font-size: 12px; }
 
-    /* MENÚ FLOTANTE DE PERFIL */
-    .profile-wrapper { position: relative; }
-    .avatar-btn {
-      display: flex; align-items: center; gap: 6px;
-      background: none; border: none; cursor: pointer; padding: 2px 4px; border-radius: 999px;
-    }
+    .avatar-btn { display: flex; align-items: center; gap: 6px; background: none; border: none; cursor: pointer; padding: 2px 4px; border-radius: 999px; }
     .avatar-btn:hover { background: #f3f4f6; }
-    .avatar {
-      width: 34px; height: 34px; border-radius: 50%;
-      background: #e5e7eb; color: #1f2937;
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 700; font-size: 13px;
-    }
+    .avatar { width: 34px; height: 34px; border-radius: 50%; background: #e5e7eb; color: #1f2937; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; }
     .avatar-caret { font-size: 11px; color: #4b5563; }
-    .profile-menu {
-      position: absolute;
-      top: 44px;
-      right: 0;
-      width: 235px;
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-      padding: 6px 0;
-      z-index: 100;
-    }
-    .profile-menu-header {
-      padding: 10px 14px;
-      border-bottom: 1px solid #f1f5f9;
-      margin-bottom: 4px;
-    }
+    .profile-menu { position: absolute; top: 44px; right: 0; width: 235px; background: #fff; border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12); padding: 6px 0; z-index: 100; }
+    .profile-menu-header { padding: 10px 14px; border-bottom: 1px solid #f1f5f9; margin-bottom: 4px; }
     .profile-menu-name { font-size: 14px; font-weight: 700; color: #111827; }
     .profile-menu-email { font-size: 12px; color: var(--muted); }
-    .profile-menu-item {
-      display: flex; align-items: center; gap: 10px;
-      width: 100%; text-align: left;
-      background: none; border: none;
-      padding: 9px 14px;
-      font-size: 14px; color: #374151;
-      cursor: pointer;
-    }
+    .profile-menu-item { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: none; border: none; padding: 9px 14px; font-size: 14px; color: #374151; cursor: pointer; }
     .profile-menu-item:hover { background: #f1f5f9; color: var(--gov-blue); }
     .profile-menu-divider { height: 1px; background: #f1f5f9; margin: 4px 0; }
     .profile-menu-item.danger { color: var(--danger-text); }
     .profile-menu-item.danger:hover { background: var(--danger-bg); color: #991b1b; }
 
     /* CONTAINER */
-    .container { max-width: 1120px; margin: 0 auto; padding: 20px 16px 40px; }
-    .page-header {
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
-      margin-bottom: 16px;
-    }
+    .container { max-width: 1180px; margin: 0 auto; padding: 20px 16px 40px; }
+    .page-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
     .page-title { font-size: 24px; font-weight: 700; }
     .breadcrumb { font-size: 13px; color: var(--muted); margin-top: 4px; }
-    .btn {
-      background: #fff; border: 1px solid #cbd5e1; color: #1f2937;
-      padding: 7px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; cursor: pointer;
-    }
+    .btn { background: #fff; border: 1px solid #cbd5e1; color: #1f2937; padding: 7px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; cursor: pointer; }
     .btn:hover { background: #f8fafc; }
     .btn-primary { background: var(--gov-blue); border-color: var(--gov-blue); color: #fff; }
     .btn-primary:hover { background: #00447a; }
-
     .greeting { font-size: 20px; font-weight: 600; margin-bottom: 18px; }
 
-    /* PANEL */
-    .panel {
-      background: var(--card); border: 1px solid var(--border); border-radius: 8px;
-      padding: 18px; margin-bottom: 18px;
-    }
+    /* PANEL & GRID */
+    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 18px; margin-bottom: 18px; }
     .panel-title { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
-
-    /* FILTERS */
     .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-    .filters select, .filters input {
-      border: 1px solid #cbd5e1; border-radius: 6px; padding: 6px 10px; font-size: 13px; background: #fff;
-    }
-
-    /* GRID DE CURSOS */
-    .course-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 16px;
-    }
-    .course-card {
-      border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
-      background: #fff; display: flex; flex-direction: column; cursor: pointer;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-    }
+    .filters select, .filters input { border: 1px solid #cbd5e1; border-radius: 6px; padding: 6px 10px; font-size: 13px; background: #fff; }
+    .course-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+    .course-card { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #fff; display: flex; flex-direction: column; cursor: pointer; transition: transform 0.15s ease, box-shadow 0.15s ease; }
     .course-card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.08); }
     .course-banner { height: 110px; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 800; font-size: 22px; letter-spacing: 1px; }
     .course-body { padding: 12px 14px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
@@ -268,72 +125,66 @@
     .progress-fill { height: 100%; background: var(--gov-blue); }
     .course-meta { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); }
 
-    /* BADGES NOTA */
-    .grade-pill {
-      display: inline-block; padding: 2px 8px; border-radius: 999px;
-      font-size: 12px; font-weight: 700; white-space: nowrap;
-    }
+    .grade-pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap; }
     .grade-apto { background: var(--success-bg); color: var(--success-text); }
     .grade-num-high { background: #dcfce7; color: #166534; }
     .grade-num-mid { background: #dbeafe; color: #1e40af; }
     .grade-none { background: #f3f4f6; color: #4b5563; }
     .grade-pending { background: #fef3c7; color: #92400e; }
 
-    /* TABS GTB */
-    .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
-    .tab-btn {
-      padding: 8px 14px; border: 1px solid #bfdbfe; border-radius: 6px;
-      background: var(--tab-inactive); color: #1e3a8a; font-size: 13px; font-weight: 600; cursor: pointer;
-    }
-    .tab-btn.active { background: var(--tab-active); border-color: var(--tab-active); color: #fff; }
+    /* ESTILO CALIFICACIONES MOODLE */
+    .grades-hero { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 18px 20px; margin-bottom: 16px; }
+    .grades-hero-top { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-bottom: 12px; }
+    .grades-avatar-xl { width: 76px; height: 76px; border-radius: 50%; background: #e5e7eb; color: #374151; display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 600; }
+    .grades-user-name { font-size: 28px; font-weight: 700; color: #111827; line-height: 1.2; }
+    .grades-msg-btn { margin-top: 6px; background: none; border: none; color: #1f2937; font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .grades-msg-btn:hover { color: var(--gov-blue); text-decoration: underline; }
+    .grades-layout { display: grid; grid-template-columns: 245px 1fr; gap: 18px; align-items: start; }
+    @media (max-width: 820px) { .grades-layout { grid-template-columns: 1fr; } }
 
-    /* LISTAS Y UNIDADES */
-    .unit-box {
-      border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px;
-      margin-bottom: 12px; background: #fff;
-    }
+    .nav-drawer { background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 12px; max-height: 460px; overflow-y: auto; }
+    .nav-drawer-title { font-size: 16px; font-weight: 600; color: #111827; margin-bottom: 10px; }
+    .nav-tree-item { font-size: 13px; color: #1f2937; padding: 4px 6px; border-radius: 4px; cursor: pointer; }
+    .nav-tree-item:hover { background: #f3f4f6; }
+    .nav-tree-sub { padding-left: 16px; margin-top: 2px; }
+    .nav-tree-course { font-size: 12.5px; color: #0b5ed7; padding: 3px 6px; border-radius: 4px; cursor: pointer; }
+    .nav-tree-course:hover { background: #eff6ff; text-decoration: underline; }
+
+    .grades-table-card { background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 20px; }
+    .grades-table-title { font-size: 24px; font-weight: 500; color: #111827; margin-bottom: 14px; }
+    .moodle-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .moodle-table th { text-align: left; padding: 11px 12px; border-top: 1px solid #cbd5e1; border-bottom: 2px solid #cbd5e1; font-weight: 700; color: #111827; }
+    .moodle-table td { padding: 11px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: middle; }
+    .moodle-table tbody tr:nth-child(odd) { background: #f3f4f6; }
+    .moodle-table tbody tr:hover { background: #e8f1f8; }
+
+    /* TABS & UNITS */
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .tab-btn { padding: 8px 14px; border: 1px solid #bfdbfe; border-radius: 6px; background: var(--tab-inactive); color: #1e3a8a; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .tab-btn.active { background: var(--tab-active); border-color: var(--tab-active); color: #fff; }
+    .unit-box { border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; background: #fff; }
     .unit-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; margin-bottom: 8px; }
     .unit-locked { background: #f3f4f6; color: #6b7280; }
     .lock-tag { font-size: 11px; background: #e5e7eb; color: #4b5563; padding: 2px 8px; border-radius: 4px; font-weight: 600; }
-    .task-item {
-      border-top: 1px solid #f1f5f9; padding: 10px 0;
-      display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
-      font-size: 14px;
-    }
+    .task-item { border-top: 1px solid #f1f5f9; padding: 10px 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; font-size: 14px; }
     .task-item:first-child { border-top: none; }
     .task-meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
 
-    /* TABLA CALIFICACIONES */
-    table { width: 100%; border-collapse: collapse; font-size: 14px; }
-    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
-    th { background: #f8fafc; font-weight: 700; font-size: 13px; color: #374151; }
-
-    /* PERFIL */
     .profile-card { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-    .profile-avatar-lg {
-      width: 72px; height: 72px; border-radius: 50%;
-      background: var(--gov-blue-light); color: var(--gov-blue);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 26px; font-weight: 800;
-    }
+    .profile-avatar-lg { width: 72px; height: 72px; border-radius: 50%; background: var(--gov-blue-light); color: var(--gov-blue); display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 800; }
     .profile-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 14px; }
     .profile-field { background: #f8fafc; border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; }
     .profile-field-label { font-size: 11px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
     .profile-field-value { font-size: 14px; font-weight: 600; margin-top: 2px; }
 
-    /* FOOTER */
     .footer-info { text-align: center; font-size: 13px; color: #4b5563; padding: 20px 16px; border-top: 1px solid var(--border); background: #fff; margin-top: 30px; }
-    .footer-gov {
-      background: var(--gov-yellow); color: #111827;
-      padding: 10px 20px; font-size: 12px; font-weight: 600;
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
-    }
+    .footer-gov { background: var(--gov-yellow); color: #111827; padding: 10px 20px; font-size: 12px; font-weight: 600; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
     .hidden { display: none !important; }
   </style>
 </head>
 <body>
 
-  <!-- PANTALLA DE INICIO DE SESIÓN -->
+  <!-- LOGIN -->
   <div id="login-screen" class="login-shell">
     <header class="login-topbar">
       <div class="brand">
@@ -342,7 +193,6 @@
       </div>
       <span style="font-size:13px; color:var(--muted);">IES El Rincón · EVAGD</span>
     </header>
-
     <main class="login-main">
       <form class="login-card" id="login-form" onsubmit="handleLogin(event)">
         <div class="login-logo">
@@ -353,31 +203,26 @@
           </div>
         </div>
         <p class="login-subtitle">Introduce tu usuario y contraseña para acceder a tus cursos y calificaciones.</p>
-
         <div id="login-error" class="login-error hidden">Usuario o contraseña incorrectos.</div>
-
         <div class="form-group">
           <label class="form-label" for="login-user">Usuario</label>
           <input class="form-input" id="login-user" type="text" autocomplete="username" placeholder="Ej. 12345678A" required />
         </div>
-
         <div class="form-group">
           <label class="form-label" for="login-pass">Contraseña</label>
           <input class="form-input" id="login-pass" type="password" autocomplete="current-password" placeholder="Introduce tu contraseña" required />
         </div>
-
         <button class="btn-login" type="submit">Acceder al CAMPUS</button>
-        <div class="login-hint">Moodle · IES El Rincón</div>
+        <div class="login-hint">IES El Rincón</div>
       </form>
     </main>
-
     <div class="footer-gov">
       <span>© Gobierno de Canarias</span>
       <span>Aviso Legal · Sugerencias y Reclamaciones</span>
     </div>
   </div>
 
-  <!-- APLICACIÓN AUTENTICADA -->
+  <!-- APP -->
   <div id="app-shell" class="hidden">
     <header class="topbar">
       <div class="brand" onclick="showView('dashboard')">
@@ -385,10 +230,8 @@
         <div class="brand-text">CAMPUS</div>
       </div>
       <div class="topbar-right">
-
-        <!-- BOTÓN + MENÚ FLOTANTE DE NOTIFICACIONES -->
         <div class="notif-wrapper" id="notif-wrapper">
-          <button class="icon-btn" title="Notificaciones" onclick="toggleNotifMenu(event)" aria-label="Notificaciones">
+          <button class="icon-btn" title="Notificaciones" onclick="toggleNotifMenu(event)">
             🔔<span class="badge" id="notif-badge">3</span>
           </button>
           <div class="notif-menu hidden" id="notif-menu">
@@ -397,37 +240,25 @@
               <button class="notif-mark" onclick="markAllNotifsRead()">Marcar como leídas</button>
             </div>
             <button class="notif-item unread" onclick="openNotifTarget('grades')">
-              <div class="notif-top">
-                <span class="notif-title">📊 Notas ya disponibles</span>
-                <span class="notif-time">11:47</span>
-              </div>
+              <div class="notif-top"><span class="notif-title">📊 Notas ya disponibles</span><span class="notif-time">11:47</span></div>
               <div class="notif-desc">Las calificaciones de la 1ª Evaluación de 1º ASIR-MA ya están publicadas.</div>
             </button>
             <button class="notif-item unread" onclick="openNotifTarget('gtb', 'ut2')">
-              <div class="notif-top">
-                <span class="notif-title">📝 Tarea calificable: AE2.8</span>
-                <span class="notif-time">Ayer · 18:20</span>
-              </div>
+              <div class="notif-top"><span class="notif-title">📝 Tarea calificable: AE2.8</span><span class="notif-time">Ayer · 18:20</span></div>
               <div class="notif-desc">1ASIRMA - GTB: Revisión completada en UT2 - Diseño de Modelos Lógicos.</div>
             </button>
             <button class="notif-item unread" onclick="openNotifTarget('gtb', 'ut3')">
-              <div class="notif-top">
-                <span class="notif-title">📌 Nueva tarea abierta: AA3.1</span>
-                <span class="notif-time">20 dic · 09:15</span>
-              </div>
+              <div class="notif-top"><span class="notif-title">📌 Nueva tarea abierta: AA3.1</span><span class="notif-time">20 dic · 09:15</span></div>
               <div class="notif-desc">1ASIRMA - GTB: Diseño físico de BBDD disponible en UT3.</div>
             </button>
-            <div class="notif-footer">
-              <a onclick="openNotifTarget('grades')">Ver boletín de calificaciones</a>
-            </div>
+            <div class="notif-footer"><a onclick="openNotifTarget('grades')">Ver boletín de calificaciones</a></div>
           </div>
         </div>
 
         <button class="icon-btn" title="Mensajes" onclick="alert('No tienes mensajes nuevos sin leer.')">💬</button>
 
-        <!-- BOTÓN + MENÚ FLOTANTE DE PERFIL -->
         <div class="profile-wrapper" id="profile-wrapper">
-          <button class="avatar-btn" onclick="toggleProfileMenu(event)" aria-label="Menú de usuario">
+          <button class="avatar-btn" onclick="toggleProfileMenu(event)">
             <div class="avatar">KA</div>
             <span class="avatar-caret">▾</span>
           </button>
@@ -449,8 +280,7 @@
     </header>
 
     <main class="container">
-
-      <!-- VISTA: ÁREA PERSONAL -->
+      <!-- ÁREA PERSONAL -->
       <section id="view-dashboard">
         <div class="page-header">
           <div>
@@ -462,9 +292,7 @@
             <button class="btn">Personalizar esta página</button>
           </div>
         </div>
-
         <div class="greeting">¡Hola, Karim! 👋</div>
-
         <div class="panel">
           <div class="panel-title">Vista general de curso (1º ASIR-MA · Cierre 1er Trimestre)</div>
           <div class="filters">
@@ -477,19 +305,59 @@
           </div>
           <div id="course-grid" class="course-grid"></div>
         </div>
-
         <div class="panel">
           <div class="panel-title">Línea de tiempo</div>
           <p style="font-size:13px; color:var(--muted);">No hay actividades que requieran acciones en este momento. (1er trimestre finalizado).</p>
         </div>
-
         <div class="panel">
           <div class="panel-title">Avisos recientes</div>
           <p style="font-size:13px; color:var(--muted);">(Aún no se han publicado nuevas noticias para el 2º trimestre.)</p>
         </div>
       </section>
 
-      <!-- VISTA: PERFIL -->
+      <!-- CALIFICACIONES (ESTILO MOODLE DE LA CAPTURA) -->
+      <section id="view-grades" class="hidden">
+        <div class="grades-hero">
+          <div class="grades-hero-top">
+            <div class="grades-avatar-xl">KA</div>
+            <div>
+              <div class="grades-user-name">Karim Atik Álvarez</div>
+              <button class="grades-msg-btn" onclick="alert('No tienes mensajes nuevos sin leer.')">💬 Mensaje</button>
+            </div>
+          </div>
+          <div class="breadcrumb">
+            <a onclick="showView('dashboard')">Área personal</a> / <span style="color:#0b5ed7;">Calificaciones</span>
+          </div>
+        </div>
+
+        <div class="grades-layout">
+          <aside class="nav-drawer">
+            <div class="nav-drawer-title">Navegación</div>
+            <div class="nav-tree-item" onclick="showView('dashboard')">▾ Área personal</div>
+            <div class="nav-tree-sub">
+              <div class="nav-tree-item" onclick="showView('dashboard')">🏠 Página principal del sitio</div>
+              <div class="nav-tree-item">▸ Páginas del sitio</div>
+              <div class="nav-tree-item" onclick="showView('dashboard')">▾ Mis cursos</div>
+              <div class="nav-tree-sub" id="nav-courses-list"></div>
+            </div>
+          </aside>
+
+          <div class="grades-table-card">
+            <h1 class="grades-table-title">Aulas en las que soy estudiante</h1>
+            <table class="moodle-table">
+              <thead>
+                <tr>
+                  <th>Nombre del curso</th>
+                  <th>Calificación</th>
+                </tr>
+              </thead>
+              <tbody id="grades-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- PERFIL -->
       <section id="view-profile" class="hidden">
         <div class="page-header">
           <div>
@@ -507,51 +375,15 @@
             </div>
           </div>
           <div class="profile-grid">
-            <div class="profile-field">
-              <div class="profile-field-label">Identificador / Usuario</div>
-              <div class="profile-field-value">45354468D</div>
-            </div>
-            <div class="profile-field">
-              <div class="profile-field-label">Centro educativo</div>
-              <div class="profile-field-value">IES El Rincón (Las Palmas de G.C.)</div>
-            </div>
-            <div class="profile-field">
-              <div class="profile-field-label">Grupo y Aula</div>
-              <div class="profile-field-value">1º ASIR M · Aula G-204</div>
-            </div>
-            <div class="profile-field">
-              <div class="profile-field-label">Tutora</div>
-              <div class="profile-field-value">Leticia Espino Pérez</div>
-            </div>
+            <div class="profile-field"><div class="profile-field-label">Identificador / Usuario</div><div class="profile-field-value">45354468D</div></div>
+            <div class="profile-field"><div class="profile-field-label">Centro educativo</div><div class="profile-field-value">IES El Rincón (Las Palmas de G.C.)</div></div>
+            <div class="profile-field"><div class="profile-field-label">Grupo y Aula</div><div class="profile-field-value">1º ASIR M · Aula G-204</div></div>
+            <div class="profile-field"><div class="profile-field-label">Tutora</div><div class="profile-field-value">Leticia Espino Pérez</div></div>
           </div>
         </div>
       </section>
 
-      <!-- VISTA: BOLETÍN DE CALIFICACIONES -->
-      <section id="view-grades" class="hidden">
-        <div class="page-header">
-          <div>
-            <h1 class="page-title">Calificaciones · 1ª Evaluación</h1>
-            <div class="breadcrumb"><a onclick="showView('dashboard')">Área personal</a> / Calificaciones</div>
-          </div>
-          <button class="btn" onclick="showView('dashboard')">← Volver al Área personal</button>
-        </div>
-        <div class="panel">
-          <table>
-            <thead>
-              <tr>
-                <th>Módulo</th>
-                <th>Docente</th>
-                <th>Sistema de evaluación</th>
-                <th>Calificación 1ª Ev.</th>
-              </tr>
-            </thead>
-            <tbody id="grades-tbody"></tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- VISTA: DETALLE DE CURSO -->
+      <!-- DETALLE DE CURSO -->
       <section id="view-course" class="hidden">
         <div class="page-header">
           <div>
@@ -562,7 +394,6 @@
         </div>
         <div id="course-detail-content"></div>
       </section>
-
     </main>
 
     <footer class="footer-info">
@@ -583,14 +414,14 @@
 
     const courses = [
       { id: 'fuw', title: '1ASIRMA - FUW', fullName: 'Fundamentos de Hardware', category: 'IES EL RINCÓN', teacher: 'Eduardo Hernández Lanza', progress: 38, gradeType: 'apto', gradeDisplay: 'Apto', bannerBg: 'linear-gradient(135deg, #6d5dfc, #4f46e5)', bannerLabel: 'FUW' },
-      { id: 'gtb', title: '1ASIRMA - GTB', fullName: 'Gestión de Bases de Datos', category: 'ASIR', teacher: 'Leticia Espino Pérez', email: 'leticiaespino@ieselrincon.es', progress: 36, gradeType: 'numeric', gradeValue: 10, gradeDisplay: '10,00 / 10', bannerBg: 'linear-gradient(135deg, #1d4ed8, #0ea5e9)', bannerLabel: 'GTB' },
       { id: 'idp', title: '1ASIRMA - IDP - 2627', fullName: 'Implantación de Sistemas Operativos', category: 'IES EL RINCÓN', teacher: 'Oliver García Rodríguez', progress: 35, gradeType: 'apto', gradeDisplay: 'Apto', bannerBg: 'linear-gradient(135deg, #7c3aed, #6366f1)', bannerLabel: 'IDP' },
       { id: 'tutoria', title: '1ASIRMA - Tutoría', fullName: 'Tutoría de Grupo · 1º ASIR M', category: 'ASIR', teacher: 'Leticia Espino Pérez', progress: 100, gradeType: 'none', gradeDisplay: '-', bannerBg: 'linear-gradient(135deg, #0284c7, #38bdf8)', bannerLabel: 'TUTORÍA' },
-      { id: 'djk', title: '1º ASIR DJK', fullName: 'Digitalización aplicada a los sectores productivos', category: 'ASIR', teacher: 'Virginia Raquel Pérez Ojeda', progress: 34, gradeType: 'numeric', gradeValue: 7, gradeDisplay: '7,00 / 10', bannerBg: 'linear-gradient(135deg, #0f766e, #14b8a6)', bannerLabel: 'DJK' },
-      { id: 'lnd', title: 'LND_1ASIR_2627', fullName: 'Lenguajes de Marcas y Sistemas de Gestión de Información', category: 'ASIR', teacher: 'Maria Antonia Montesdeoca', progress: 35, gradeType: 'apto', gradeDisplay: 'Apto', bannerBg: 'linear-gradient(135deg, #8b5cf6, #a78bfa)', bannerLabel: 'LND' },
+      { id: 'gtb', title: '1ASIRMA - GTB', fullName: 'Gestión de Bases de Datos', category: 'ASIR', teacher: 'Leticia Espino Pérez', email: 'leticiaespino@ieselrincon.es', progress: 36, gradeType: 'numeric', gradeValue: 10, gradeDisplay: '10,00', bannerBg: 'linear-gradient(135deg, #1d4ed8, #0ea5e9)', bannerLabel: 'GTB' },
       { id: 'pni', title: 'PNI - 1ASIR - M - 26_27', fullName: 'Planificación y Administración de Redes', category: 'ASIR', teacher: 'Hugo Potau', progress: 35, gradeType: 'apto', gradeDisplay: 'Apto', bannerBg: 'linear-gradient(135deg, #0369a1, #075985)', bannerLabel: 'PNI' },
-      { id: 'ikl', title: '1ASIRMA - IKL', fullName: 'Inglés Profesional', category: 'ASIR', teacher: 'Luz Marina Nuez Viera', progress: 33, gradeType: 'numeric', gradeValue: 8, gradeDisplay: '8,00 / 10', bannerBg: 'linear-gradient(135deg, #be123c, #e11d48)', bannerLabel: 'IKL' },
-      { id: 'itk', title: '1ASIRMA - ITK', fullName: 'Itinerario personal para la empleabilidad I', category: 'ASIR', teacher: 'María del Sol García Tarajano', progress: 33, gradeType: 'numeric', gradeValue: 7.5, gradeDisplay: '7,50 / 10', bannerBg: 'linear-gradient(135deg, #b45309, #f59e0b)', bannerLabel: 'ITK' }
+      { id: 'djk', title: '1º ASIR DJK', fullName: 'Digitalización aplicada a los sectores productivos', category: 'ASIR', teacher: 'Virginia Raquel Pérez Ojeda', progress: 34, gradeType: 'numeric', gradeValue: 7, gradeDisplay: '7,00', bannerBg: 'linear-gradient(135deg, #0f766e, #14b8a6)', bannerLabel: 'DJK' },
+      { id: 'lnd', title: 'LND_1ASIR_2627', fullName: 'Lenguajes de Marcas y Sistemas de Gestión de Información', category: 'ASIR', teacher: 'Maria Antonia Montesdeoca', progress: 35, gradeType: 'apto', gradeDisplay: 'Apto', bannerBg: 'linear-gradient(135deg, #8b5cf6, #a78bfa)', bannerLabel: 'LND' },
+      { id: 'ikl', title: '1ASIRMA - IKL', fullName: 'Inglés Profesional', category: 'ASIR', teacher: 'Luz Marina Nuez Viera', progress: 33, gradeType: 'numeric', gradeValue: 8, gradeDisplay: '8,00', bannerBg: 'linear-gradient(135deg, #be123c, #e11d48)', bannerLabel: 'IKL' },
+      { id: 'itk', title: '1ASIRMA - ITK', fullName: 'Itinerario personal para la empleabilidad I', category: 'ASIR', teacher: 'María del Sol García Tarajano', progress: 33, gradeType: 'numeric', gradeValue: 7.5, gradeDisplay: '7,50', bannerBg: 'linear-gradient(135deg, #b45309, #f59e0b)', bannerLabel: 'ITK' }
     ];
 
     const extraCourseUnits = {
@@ -635,18 +466,18 @@
       djk: [
         {
           title: 'UD1. Digitalización en los sectores productivos',
-          badge: '<span class="grade-pill grade-num-mid">7,00 / 10</span>',
+          badge: '<span class="grade-pill grade-num-mid">7,00</span>',
           tasks: [
             { icon: '📄', name: 'Presentación UD1: Transformación digital e Industria 4.0', meta: 'Material de clase', status: 'Completado', cls: '' },
-            { icon: '📝', name: 'Actividad 1 - Análisis de caso de digitalización', meta: 'Entrega individual · Máx 10 pts', status: '7,50 / 10', cls: 'grade-pill grade-num-mid' }
+            { icon: '📝', name: 'Actividad 1 - Análisis de caso de digitalización', meta: 'Entrega individual · Máx 10 pts', status: '7,50', cls: 'grade-pill grade-num-mid' }
           ]
         },
         {
           title: 'UD2. Tecnologías habilitadoras digitales',
-          badge: '<span class="grade-pill grade-num-mid">7,00 / 10</span>',
+          badge: '<span class="grade-pill grade-num-mid">7,00</span>',
           tasks: [
-            { icon: '📝', name: 'Actividad 2 - IoT, Cloud y ciberseguridad aplicada', meta: 'Informe en PDF', status: '6,50 / 10', cls: 'grade-pill grade-num-mid' },
-            { icon: '✅', name: 'Prueba objetiva 1ª Evaluación DJK', meta: 'Calificación global: 7,00 / 10', status: '7,00 / 10', cls: 'grade-pill grade-num-mid' }
+            { icon: '📝', name: 'Actividad 2 - IoT, Cloud y ciberseguridad aplicada', meta: 'Informe en PDF', status: '6,50', cls: 'grade-pill grade-num-mid' },
+            { icon: '✅', name: 'Prueba objetiva 1ª Evaluación DJK', meta: 'Calificación global: 7,00', status: '7,00', cls: 'grade-pill grade-num-mid' }
           ]
         }
       ],
@@ -689,122 +520,72 @@
       ikl: [
         {
           title: 'Unit 1. IT Infrastructure & Hardware Terminology',
-          badge: '<span class="grade-pill grade-num-mid">8,00 / 10</span>',
+          badge: '<span class="grade-pill grade-num-mid">8,00</span>',
           tasks: [
-            { icon: '🎧', name: 'Listening 1 - Support desk call & troubleshooting', meta: 'Audio + cuestionario', status: '8,50 / 10', cls: 'grade-pill grade-num-mid' },
-            { icon: '📝', name: 'Writing 1 - Incident report email', meta: 'Entrega en inglés técnico', status: '7,50 / 10', cls: 'grade-pill grade-num-mid' }
+            { icon: '🎧', name: 'Listening 1 - Support desk call & troubleshooting', meta: 'Audio + cuestionario', status: '8,50', cls: 'grade-pill grade-num-mid' },
+            { icon: '📝', name: 'Writing 1 - Incident report email', meta: 'Entrega en inglés técnico', status: '7,50', cls: 'grade-pill grade-num-mid' }
           ]
         },
         {
           title: 'Unit 2. Databases, Networks & Documentation',
-          badge: '<span class="grade-pill grade-num-mid">8,00 / 10</span>',
+          badge: '<span class="grade-pill grade-num-mid">8,00</span>',
           tasks: [
-            { icon: '🗣️', name: 'Speaking task - System architecture pitch', meta: 'Evaluación oral', status: '8,00 / 10', cls: 'grade-pill grade-num-mid' }
+            { icon: '🗣️', name: 'Speaking task - System architecture pitch', meta: 'Evaluación oral', status: '8,00', cls: 'grade-pill grade-num-mid' }
           ]
         }
       ],
       itk: [
         {
           title: 'Bloque 1. Orientación profesional y búsqueda de empleo',
-          badge: '<span class="grade-pill grade-num-mid">7,50 / 10</span>',
+          badge: '<span class="grade-pill grade-num-mid">7,50</span>',
           tasks: [
-            { icon: '📝', name: 'Actividad 1 - Perfil profesional y CV Europass/LinkedIn', meta: 'Entrega PDF', status: '8,00 / 10', cls: 'grade-pill grade-num-mid' },
+            { icon: '📝', name: 'Actividad 1 - Perfil profesional y CV Europass/LinkedIn', meta: 'Entrega PDF', status: '8,00', cls: 'grade-pill grade-num-mid' },
             { icon: '📄', name: 'Mapa del sector TIC en Canarias', meta: 'Material de apoyo', status: 'Completado', cls: '' }
           ]
         },
         {
           title: 'Bloque 2. Contrato de trabajo, jornada y nómina',
-          badge: '<span class="grade-pill grade-num-mid">7,50 / 10</span>',
+          badge: '<span class="grade-pill grade-num-mid">7,50</span>',
           tasks: [
-            { icon: '📝', name: 'Supuesto práctico - Cálculo de nómina y cotizaciones', meta: 'Hoja de cálculo / PDF', status: '7,00 / 10', cls: 'grade-pill grade-num-mid' }
+            { icon: '📝', name: 'Supuesto práctico - Cálculo de nómina y cotizaciones', meta: 'Hoja de cálculo / PDF', status: '7,00', cls: 'grade-pill grade-num-mid' }
           ]
         }
       ]
     };
 
-    /* AUTENTICACIÓN */
     function syncAuthUI() {
       const isLoggedIn = sessionStorage.getItem(SESSION_KEY) === '1';
       document.getElementById('login-screen').classList.toggle('hidden', isLoggedIn);
       document.getElementById('app-shell').classList.toggle('hidden', !isLoggedIn);
-      if (isLoggedIn) {
-        renderCourses();
-        showView('dashboard');
-      }
+      if (isLoggedIn) { renderCourses(); showView('dashboard'); }
     }
-
     function handleLogin(e) {
       e.preventDefault();
       const user = document.getElementById('login-user').value.trim();
       const pass = document.getElementById('login-pass').value;
       const errorEl = document.getElementById('login-error');
-
       if (user === AUTH_USER && pass === AUTH_PASS) {
         errorEl.classList.add('hidden');
         sessionStorage.setItem(SESSION_KEY, '1');
         document.getElementById('login-pass').value = '';
         syncAuthUI();
-      } else {
-        errorEl.classList.remove('hidden');
-      }
+      } else { errorEl.classList.remove('hidden'); }
     }
+    function logout() { closeMenus(); sessionStorage.removeItem(SESSION_KEY); syncAuthUI(); }
 
-    function logout() {
-      closeMenus();
-      sessionStorage.removeItem(SESSION_KEY);
-      document.getElementById('login-error').classList.add('hidden');
-      document.getElementById('login-pass').value = '';
-      syncAuthUI();
-    }
-
-    /* MENÚS FLOTANTES */
     function closeMenus() {
       document.getElementById('profile-menu').classList.add('hidden');
       document.getElementById('notif-menu').classList.add('hidden');
     }
-    function toggleProfileMenu(e) {
-      e.stopPropagation();
-      const menu = document.getElementById('profile-menu');
-      const wasHidden = menu.classList.contains('hidden');
-      closeMenus();
-      if (wasHidden) menu.classList.remove('hidden');
-    }
-    function closeProfileMenu() {
-      document.getElementById('profile-menu').classList.add('hidden');
-    }
-    function toggleNotifMenu(e) {
-      e.stopPropagation();
-      const menu = document.getElementById('notif-menu');
-      const wasHidden = menu.classList.contains('hidden');
-      closeMenus();
-      if (wasHidden) menu.classList.remove('hidden');
-    }
-    function markAllNotifsRead() {
-      document.querySelectorAll('.notif-item.unread').forEach(el => el.classList.remove('unread'));
-      const badge = document.getElementById('notif-badge');
-      badge.textContent = '0';
-      badge.classList.add('hidden');
-    }
-    function openNotifTarget(target, tab) {
-      closeMenus();
-      if (target === 'grades') {
-        showView('grades');
-      } else if (target === 'gtb') {
-        if (tab) gtbTab = tab;
-        openCourse('gtb');
-      }
-    }
-    function menuGo(view) {
-      closeMenus();
-      showView(view);
-    }
+    function toggleProfileMenu(e) { e.stopPropagation(); const m = document.getElementById('profile-menu'); const h = m.classList.contains('hidden'); closeMenus(); if (h) m.classList.remove('hidden'); }
+    function closeProfileMenu() { document.getElementById('profile-menu').classList.add('hidden'); }
+    function toggleNotifMenu(e) { e.stopPropagation(); const m = document.getElementById('notif-menu'); const h = m.classList.contains('hidden'); closeMenus(); if (h) m.classList.remove('hidden'); }
+    function markAllNotifsRead() { document.querySelectorAll('.notif-item.unread').forEach(el => el.classList.remove('unread')); const b = document.getElementById('notif-badge'); b.textContent = '0'; b.classList.add('hidden'); }
+    function openNotifTarget(target, tab) { closeMenus(); if (target === 'grades') showView('grades'); else if (target === 'gtb') { if (tab) gtbTab = tab; openCourse('gtb'); } }
+    function menuGo(view) { closeMenus(); showView(view); }
     document.addEventListener('click', (e) => {
-      const profileWrapper = document.getElementById('profile-wrapper');
-      const notifWrapper = document.getElementById('notif-wrapper');
-      if (profileWrapper && !profileWrapper.contains(e.target)) closeProfileMenu();
-      if (notifWrapper && !notifWrapper.contains(e.target)) {
-        document.getElementById('notif-menu').classList.add('hidden');
-      }
+      if (!document.getElementById('profile-wrapper')?.contains(e.target)) closeProfileMenu();
+      if (!document.getElementById('notif-wrapper')?.contains(e.target)) document.getElementById('notif-menu').classList.add('hidden');
     });
 
     function getBadgeHtml(c) {
@@ -820,42 +601,29 @@
       const grid = document.getElementById('course-grid');
       const filtered = courses.filter(c => {
         const matchType = filterType === 'all' || (filterType === 'num' && c.gradeType === 'numeric') || (filterType === 'apto' && c.gradeType === 'apto');
-        const matchText = c.title.toLowerCase().includes(search) || c.fullName.toLowerCase().includes(search);
-        return matchType && matchText;
+        return matchType && (c.title.toLowerCase().includes(search) || c.fullName.toLowerCase().includes(search));
       });
       grid.innerHTML = filtered.map(c => `
         <div class="course-card" onclick="openCourse('${c.id}')">
           <div class="course-banner" style="background:${c.bannerBg}">${c.bannerLabel}</div>
           <div class="course-body">
-            <div>
-              <div class="course-name">★ ${c.title}</div>
-              <div class="course-cat">${c.category} · ${c.teacher}</div>
-            </div>
-            <div>
-              <div class="progress-bar"><div class="progress-fill" style="width:${c.progress}%"></div></div>
-              <div class="course-meta">
-                <span>${c.progress}% completado</span>
-                ${getBadgeHtml(c)}
-              </div>
-            </div>
+            <div><div class="course-name">★ ${c.title}</div><div class="course-cat">${c.category} · ${c.teacher}</div></div>
+            <div><div class="progress-bar"><div class="progress-fill" style="width:${c.progress}%"></div></div><div class="course-meta"><span>${c.progress}% completado</span>${getBadgeHtml(c)}</div></div>
           </div>
         </div>
       `).join('');
     }
 
     function renderGrades() {
-      const tbody = document.getElementById('grades-tbody');
-      tbody.innerHTML = courses.map(c => {
-        const evalText = c.gradeType === 'numeric' ? 'Numérica (0 a 10)' : (c.gradeType === 'apto' ? 'Apto / No Apto' : 'No evaluable');
-        return `
-          <tr>
-            <td><a onclick="openCourse('${c.id}')"><strong>${c.title}</strong></a><br/><span style="font-size:12px;color:var(--muted);">${c.fullName}</span></td>
-            <td>${c.teacher}</td>
-            <td>${evalText}</td>
-            <td>${getBadgeHtml(c)}</td>
-          </tr>
-        `;
-      }).join('');
+      document.getElementById('nav-courses-list').innerHTML = courses.map(c =>
+        `<div class="nav-tree-course" onclick="openCourse('${c.id}')">▸ ${c.title}</div>`
+      ).join('');
+      document.getElementById('grades-tbody').innerHTML = courses.map(c => `
+        <tr>
+          <td><a onclick="openCourse('${c.id}')">${c.title}</a></td>
+          <td>${c.gradeType === 'none' ? '-' : c.gradeDisplay}</td>
+        </tr>
+      `).join('');
     }
 
     let gtbTab = 'general';
@@ -938,18 +706,18 @@
         } else if (gtbTab === 'ut1') {
           body = `
             <div class="unit-box">
-              <div class="unit-header"><span>UT1 - Elementos de las Bases de Datos</span><span class="grade-pill grade-num-high">10,00 / 10</span></div>
-              <div class="task-item"><div>📝 <strong>AE1.1 - Elementos de las BBDD</strong><div class="task-meta">Claves primarias y foráneas · PDF · Máx 10 pts</div></div><span class="grade-pill grade-num-high">10,00 / 10</span></div>
-              <div class="task-item"><div>📝 <strong>AE1.2 - Diseño de BBDD</strong><div class="task-meta">Diseño préstamos portátiles/tablets · Parejas · Máx 10 pts</div></div><span class="grade-pill grade-num-high">10,00 / 10</span></div>
-              <div class="task-item"><div>✅ <strong>PE1.1 - UT1 Elementos de las Bases de Datos</strong><div class="task-meta">Prueba escrita UT1</div></div><span class="grade-pill grade-num-high">10,00 / 10</span></div>
+              <div class="unit-header"><span>UT1 - Elementos de las Bases de Datos</span><span class="grade-pill grade-num-high">10,00</span></div>
+              <div class="task-item"><div>📝 <strong>AE1.1 - Elementos de las BBDD</strong><div class="task-meta">Claves primarias y foráneas · PDF · Máx 10 pts</div></div><span class="grade-pill grade-num-high">10,00</span></div>
+              <div class="task-item"><div>📝 <strong>AE1.2 - Diseño de BBDD</strong><div class="task-meta">Diseño préstamos portátiles/tablets · Parejas · Máx 10 pts</div></div><span class="grade-pill grade-num-high">10,00</span></div>
+              <div class="task-item"><div>✅ <strong>PE1.1 - UT1 Elementos de las Bases de Datos</strong><div class="task-meta">Prueba escrita UT1</div></div><span class="grade-pill grade-num-high">10,00</span></div>
             </div>
           `;
         } else if (gtbTab === 'ut2') {
           body = `
             <div class="unit-box">
-              <div class="unit-header"><span>UT2 - Diseño de Modelos Lógicos</span><span class="grade-pill grade-num-high">10,00 / 10</span></div>
-              <div class="task-item"><div>📝 <strong>AE2.1 a AE2.8</strong><div class="task-meta">Actividades evaluables y diagramas E/R y relacional</div></div><span class="grade-pill grade-num-high">10,00 / 10</span></div>
-              <div class="task-item"><div>✅ <strong>PE2.1 - UT2 Diseño de modelos lógicos</strong><div class="task-meta">Prueba escrita UT2</div></div><span class="grade-pill grade-num-high">10,00 / 10</span></div>
+              <div class="unit-header"><span>UT2 - Diseño de Modelos Lógicos</span><span class="grade-pill grade-num-high">10,00</span></div>
+              <div class="task-item"><div>📝 <strong>AE2.1 a AE2.8</strong><div class="task-meta">Actividades evaluables y diagramas E/R y relacional</div></div><span class="grade-pill grade-num-high">10,00</span></div>
+              <div class="task-item"><div>✅ <strong>PE2.1 - UT2 Diseño de modelos lógicos</strong><div class="task-meta">Prueba escrita UT2</div></div><span class="grade-pill grade-num-high">10,00</span></div>
             </div>
           `;
         } else {
@@ -964,36 +732,15 @@
         }
         content.innerHTML = tabs + body;
       } else {
-        const evalText = c.gradeType === 'numeric' ? 'Numérica (0 a 10)' : (c.gradeType === 'apto' ? 'Apto / No Apto' : 'No evaluable');
         const units = extraCourseUnits[id] || [];
-        const unitsHtml = units.map(u => `
-          <div class="unit-box">
-            <div class="unit-header"><span>${u.title}</span>${u.badge}</div>
-            ${u.tasks.map(t => `
-              <div class="task-item">
-                <div>${t.icon} <strong>${t.name}</strong><div class="task-meta">${t.meta}</div></div>
-                ${t.cls ? `<span class="${t.cls}">${t.status}</span>` : `<span style="font-size:13px;color:var(--muted);">${t.status}</span>`}
-              </div>
-            `).join('')}
-          </div>
-        `).join('');
-
-        content.innerHTML = `
-          <div class="panel">
-            <h2 style="margin-bottom:6px;">${c.fullName}</h2>
-            <p style="font-size:14px; color:var(--muted);">Docente: ${c.teacher} · Evaluación: ${evalText} · Nota 1ª Ev.: ${getBadgeHtml(c)}</p>
-          </div>
-          ${unitsHtml}
-        `;
+        content.innerHTML = `<div class="panel"><h2>${c.fullName}</h2><p style="font-size:14px; color:var(--muted);">Docente: ${c.teacher} · Nota 1ª Ev.: ${getBadgeHtml(c)}</p></div>` +
+          units.map(u => `<div class="unit-box"><div class="unit-header"><span>${u.title}</span>${u.badge}</div>${u.tasks.map(t => `<div class="task-item"><div>${t.icon} <strong>${t.name}</strong><div class="task-meta">${t.meta}</div></div>${t.cls ? `<span class="${t.cls}">${t.status}</span>` : `<span style="font-size:13px;color:var(--muted);">${t.status}</span>`}</div>`).join('')}</div>`).join('');
       }
       showView('course');
     }
 
     function showView(name) {
-      document.getElementById('view-dashboard').classList.add('hidden');
-      document.getElementById('view-profile').classList.add('hidden');
-      document.getElementById('view-grades').classList.add('hidden');
-      document.getElementById('view-course').classList.add('hidden');
+      ['dashboard', 'grades', 'profile', 'course'].forEach(v => document.getElementById('view-' + v).classList.add('hidden'));
       document.getElementById('view-' + name).classList.remove('hidden');
       if (name === 'grades') renderGrades();
       window.scrollTo(0, 0);
